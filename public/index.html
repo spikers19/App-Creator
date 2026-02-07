@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>App Creator – KI-Game Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <div class="brand">
+          <span class="logo">⚡</span>
+          <div>
+            <h1>App Creator</h1>
+            <p>KI-Game Studio</p>
+          </div>
+        </div>
+        <nav class="topbar-actions">
+          <button class="ghost" type="button">Login</button>
+          <button class="ghost" type="button">Registrieren</button>
+          <button id="themeToggle" class="toggle" type="button">🌙 Dark</button>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div>
+            <span class="pill">Revolutionäre KI-Game-App</span>
+            <h2>Deine Spielidee. Sofort programmiert.</h2>
+            <p>
+              Erstelle, verbessere und veröffentliche Spiele in Minuten. Live-Status, KI-Chat und automatische
+              Fehlerbehebung inklusive.
+            </p>
+            <div class="hero-actions">
+              <button class="primary" type="button">Spielidee starten</button>
+              <button class="secondary" type="button">Demo ansehen</button>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="status">
+              <span>🔧 Logik</span>
+              <span class="progress">70%</span>
+            </div>
+            <div class="status">
+              <span>🎨 Grafik</span>
+              <span class="progress">45%</span>
+            </div>
+            <div class="status">
+              <span>🕹️ Gameplay</span>
+              <span class="progress">82%</span>
+            </div>
+            <div class="preview">
+              <p>Live-Preview</p>
+              <div class="preview-screen">
+                <span>⚡</span>
+                <span>✨</span>
+                <span>🎯</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid two">
+          <article class="card">
+            <header>
+              <h3>🧠 KI-Spielideen-Generator</h3>
+              <p>Gib ein Thema ein, erhalte ein komplettes Spielkonzept.</p>
+            </header>
+            <div class="input-row">
+              <input id="ideaInput" type="text" placeholder="z. B. Cyberpiraten, Rhythmus, Koop" />
+              <button id="generateIdea" class="primary" type="button">Generieren</button>
+            </div>
+            <div id="ideaResult" class="result">
+              <strong>Vorschlag:</strong>
+              <p>„Neon Drift“ – ein futuristischer Racer mit Rhythmus-Boostern, Ranglisten und Koop-Events.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <header>
+              <h3>🤖 Automatische Spiel-Programmierung</h3>
+              <p>KI baut dein Spiel Schritt für Schritt – mit Live-Status.</p>
+            </header>
+            <ul class="timeline">
+              <li class="done">Geplant</li>
+              <li class="active">In Entwicklung</li>
+              <li>Test</li>
+              <li>Fertig</li>
+            </ul>
+            <div class="progress-track">
+              <div class="progress-bar" style="width: 62%"></div>
+            </div>
+            <p class="hint">Letzte Änderung: Gegner-KI verbessert ✅</p>
+          </article>
+        </section>
+
+        <section class="grid three">
+          <article class="card">
+            <header>
+              <h3>💬 KI-Chat im Spiel</h3>
+              <p>Änderungen per Chat: schwerer, mehr Power-Ups, Bugs fixen.</p>
+            </header>
+            <div class="chat">
+              <div class="bubble user">Mach das Spiel schwerer.</div>
+              <div class="bubble ai">Klar! Ich erhöhe Gegner-Speed und füge neue Hindernisse hinzu.</div>
+            </div>
+            <div class="input-row">
+              <input id="chatInput" type="text" placeholder="Deine Änderung..." />
+              <button id="sendChat" class="secondary" type="button">Senden</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <header>
+              <h3>🛠️ Automatische Fehlererkennung</h3>
+              <p>KI scannt Logik & Performance, erklärt und behebt Bugs.</p>
+            </header>
+            <ul class="list">
+              <li>🐛 Kollisionscheck optimiert</li>
+              <li>⚠️ Speicherleck in Level 4 erkannt</li>
+              <li>✅ Fix nach Bestätigung eingespielt</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <header>
+              <h3>📊 Live-Entwicklungsstatus</h3>
+              <p>Timeline, Fortschritt und visuelle Vorschau immer im Blick.</p>
+            </header>
+            <div class="status-stack">
+              <div>
+                <span class="label">Status</span>
+                <strong>In Entwicklung</strong>
+              </div>
+              <div>
+                <span class="label">Nächster Schritt</span>
+                <strong>Gameplay Balancing</strong>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="card" id="dashboard">
+          <header>
+            <h3>🧩 Dashboard</h3>
+            <p>Alle Spiele, Status, Likes und letzte KI-Updates.</p>
+          </header>
+          <div class="grid three">
+            <div class="game-card">
+              <h4>Starforge Arena</h4>
+              <p class="meta">Privat · 1.204 Aufrufe · 312 Likes</p>
+              <p class="meta">Letzte KI-Änderung: Boss-Phase verbessert</p>
+              <div class="actions">
+                <button class="secondary" type="button">Umbenennen</button>
+                <button class="primary" type="button">Weiter entwickeln</button>
+              </div>
+            </div>
+            <div class="game-card">
+              <h4>Mythic Loop</h4>
+              <p class="meta">Veröffentlicht · 9.402 Aufrufe · 1.120 Likes</p>
+              <p class="meta">Letzte KI-Änderung: Neue Power-Ups</p>
+              <div class="actions">
+                <button class="secondary" type="button">Umbenennen</button>
+                <button class="primary" type="button">Weiter entwickeln</button>
+              </div>
+            </div>
+            <div class="game-card">
+              <h4>Pixel Bloom</h4>
+              <p class="meta">Privat · 430 Aufrufe · 45 Likes</p>
+              <p class="meta">Letzte KI-Änderung: UI optimiert</p>
+              <div class="actions">
+                <button class="secondary" type="button">Umbenennen</button>
+                <button class="primary" type="button">Weiter entwickeln</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid two">
+          <article class="card">
+            <header>
+              <h3>🌍 Community & Veröffentlichung</h3>
+              <p>Spiele entdecken, liken und nach Beliebtheit sortieren.</p>
+            </header>
+            <div class="community">
+              <div class="community-card">
+                <h4>Trending</h4>
+                <p>🔥 1. Platz: Neon Drift</p>
+                <p>❤️ 4.3k Likes · ⏱️ 2.1k Plays</p>
+              </div>
+              <div class="community-card">
+                <h4>Beliebteste</h4>
+                <p>🥇 Arcadia Rush</p>
+                <p>❤️ 7.9k Likes · ⏱️ 12k Plays</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <header>
+              <h3>🔐 Accounts & Rechte</h3>
+              <p>Eigene Spiele editieren, öffentliche Spiele nur spielen.</p>
+            </header>
+            <ul class="list">
+              <li>✅ Login & Registrierung</li>
+              <li>✅ Benutzername frei wählbar</li>
+              <li>✅ Rollen: Creator vs. Player</li>
+            </ul>
+          </article>
+        </section>
+      </main>
+
+      <footer>
+        <p>Powered by KI · Mobile & Desktop optimiert</p>
+      </footer>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
